@@ -1,0 +1,1 @@
+export * from './user-technician.typeorm.entity';
